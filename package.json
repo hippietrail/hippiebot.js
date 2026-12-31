@@ -26,5 +26,8 @@
     "@types/source-map-support": "^0.5.10",
     "typescript": "^5.9.3",
     "vitest": "^4.1.8"
+  },
+  "overrides": {
+    "domutils": "^4.1.0"
   }
 }
